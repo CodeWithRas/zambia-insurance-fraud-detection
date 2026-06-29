@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Insurance Claims Fraud Detection | Mutila Kasonkomona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root{--black:#090c0f;--dark:#0e1318;--card:#131a22;--border:#1e2a35;--gold:#c9a84c;--white:#f0ece4;--muted:#6b7a8d;--teal:#2a8f6f;--red:#c0392b;--blue:#2e86ab;--orange:#e67e22;}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--black);color:var(--white);font-family:'DM Sans',sans-serif;font-weight:300;line-height:1.7;}
+  header{background:var(--dark);border-bottom:1px solid var(--border);padding:3rem 2rem 2.5rem;text-align:center;}
+  .back-link{display:inline-block;font-family:'DM Mono',monospace;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-bottom:2rem;}
+  .back-link:hover{color:var(--gold);}
+  .project-tag{font-family:'DM Mono',monospace;font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--red);margin-bottom:1rem;}
+  h1{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,3rem);font-weight:900;line-height:1.1;margin-bottom:1rem;max-width:720px;margin-left:auto;margin-right:auto;}
+  h1 span{color:var(--gold);}
+  .meta{display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;margin-top:1.5rem;}
+  .meta-item{font-family:'DM Mono',monospace;font-size:0.72rem;letter-spacing:0.1em;color:var(--muted);}
+  .meta-item strong{color:var(--white);}
+  main{max-width:900px;margin:0 auto;padding:3.5rem 2rem 5rem;}
+  .kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);margin-bottom:3.5rem;}
+  .kpi-card{background:var(--card);padding:1.5rem;text-align:center;}
+  .kpi-value{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:900;line-height:1;margin-bottom:0.4rem;}
+  .kpi-label{font-family:'DM Mono',monospace;font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);}
+  h2{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;color:var(--white);margin-bottom:1rem;padding-bottom:0.6rem;border-bottom:1px solid var(--border);}
+  h3{font-family:'DM Mono',monospace;font-size:0.85rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin:1.8rem 0 0.6rem;}
+  p{color:#b0aaa0;margin-bottom:1rem;font-size:0.95rem;}
+  section{margin-bottom:3.5rem;}
+  .chart-block{background:var(--dark);border:1px solid var(--border);padding:1.5rem;margin:1.5rem 0;text-align:center;}
+  .chart-block img{width:100%;height:auto;display:block;}
+  .chart-caption{font-family:'DM Mono',monospace;font-size:0.68rem;letter-spacing:0.1em;color:var(--muted);margin-top:0.8rem;}
+  .finding{background:var(--card);border-left:3px solid var(--gold);padding:1rem 1.5rem;margin-bottom:1rem;font-size:0.9rem;color:#b0aaa0;}
+  .finding strong{color:var(--white);}
+  .finding.teal{border-left-color:var(--teal);}
+  .finding.red{border-left-color:var(--red);}
+  .finding.orange{border-left-color:var(--orange);}
+  .tools-row{display:flex;gap:0.6rem;flex-wrap:wrap;margin-top:1rem;}
+  .tool-chip{background:var(--card);border:1px solid var(--border);font-family:'DM Mono',monospace;font-size:0.7rem;letter-spacing:0.08em;padding:0.3rem 0.8rem;color:var(--gold);}
+  pre{background:var(--card);border:1px solid var(--border);padding:1.2rem 1.5rem;overflow-x:auto;font-family:'DM Mono',monospace;font-size:0.78rem;line-height:1.65;color:#9db8cc;margin:1rem 0;}
+  .cm{color:var(--muted);}.ck{color:var(--gold);}.cs{color:var(--teal);}
+  footer{text-align:center;padding:2rem;border-top:1px solid var(--border);font-family:'DM Mono',monospace;font-size:0.68rem;letter-spacing:0.1em;color:var(--muted);}
+  footer a{color:var(--gold);text-decoration:none;}
+  @media(max-width:640px){.kpi-grid{grid-template-columns:1fr 1fr;}}
+</style>
+</head>
+<body>
+<header>
+  <a href="../index.html" class="back-link">← Back to Portfolio</a>
+  <div class="project-tag">Insurance · Fraud Detection · Claims Analytics · 2024</div>
+  <h1>Insurance Claims<br/><span>Fraud Detection Analysis 2024</span></h1>
+  <div class="meta">
+    <div class="meta-item"><strong>Author</strong> &nbsp;Mutila Kasonkomona</div>
+    <div class="meta-item"><strong>Tools</strong> &nbsp;Python, Pandas, Matplotlib</div>
+    <div class="meta-item"><strong>Context</strong> &nbsp;3,000 Claims · 6 Policy Types · 7 Provinces</div>
+    <div class="meta-item"><strong>Year</strong> &nbsp;2024</div>
+  </div>
+</header>
+<main>
+  <div class="kpi-grid">
+    <div class="kpi-card"><div class="kpi-value" style="color:var(--red);">26.7%</div><div class="kpi-label">Overall Fraud Rate</div></div>
+    <div class="kpi-card"><div class="kpi-value" style="color:var(--red);">ZMW 39.5M</div><div class="kpi-label">Fraudulent Claim Value</div></div>
+    <div class="kpi-card"><div class="kpi-value" style="color:var(--orange);">31.7%</div><div class="kpi-label">% of Total Claims Value</div></div>
+    <div class="kpi-card"><div class="kpi-value" style="color:var(--gold);">3,000</div><div class="kpi-label">Claims Analysed</div></div>
+  </div>
+  <section>
+    <h2>Project Overview</h2>
+    <p>Insurance fraud is one of the most significant financial threats facing insurers in Zambia and across Africa. Fraudulent claims inflate premiums for honest policyholders, erode insurer profitability, and undermine trust in the insurance system. Identifying fraud patterns before claims are paid is a critical capability for any insurance company's risk and claims management team.</p>
+    <p>This analysis examines 3,000 insurance claims across 6 policy types and 7 provinces, building a multi-factor fraud detection framework. Key risk signals include claim amount anomalies, previous claims history, time to file, evidence availability, new policy age, and geographic patterns — the exact variables actuarial and claims teams use for fraud triage at companies like ZSIC, Madison, and Hollard Zambia.</p>
+    <div class="tools-row">
+      <span class="tool-chip">Python 3</span><span class="tool-chip">Pandas</span><span class="tool-chip">Matplotlib</span><span class="tool-chip">NumPy</span><span class="tool-chip">Fraud Analytics</span>
+    </div>
+  </section>
+  <section>
+    <h2>Dashboard</h2>
+    <h3>8-Panel Fraud Detection Dashboard</h3>
+    <p>The dashboard covers fraud rate and volume by policy type, provincial fraud distribution, claim amount distributions, days-to-file analysis, previous claims history effect, evidence availability impact, claim status breakdown, and monthly fraud trend.</p>
+    <div class="chart-block">
+      <img src="claims_fraud_dashboard.png" alt="Insurance Claims Fraud Detection Dashboard 2024"/>
+      <div class="chart-caption">Fig 1. Eight-panel fraud detection dashboard — 3,000 claims, 6 policy types, 7 provinces, 2024</div>
+    </div>
+  </section>
+  <section>
+    <h2>Key Findings</h2>
+    <div class="finding red"><strong>1. Fraudulent claims account for 31.7% of total claim value despite only 26.7% of volume.</strong><br/>Fraudsters consistently inflate claim amounts — fraud disproportionately impacts payout. High-value claims above ZMW 80,000 should trigger automatic enhanced review regardless of policy type.</div>
+    <div class="finding"><strong>2. Claims filed same-day or after 30 days are the highest fraud risk.</strong><br/>Both extremes of the filing timeline are red flags. Same-day filing suggests a pre-planned claim, while very late filing may indicate the claimant needed time to construct a false narrative. An 8–14 day window shows the lowest fraud rate.</div>
+    <div class="finding orange"><strong>3. Absence of both witness and police report raises fraud probability significantly.</strong><br/>Claims with neither a witness nor a police report show the highest fraud rates. Requiring at least one form of third-party evidence for claims above ZMW 20,000 would filter out a significant share of fraudulent submissions at low cost to legitimate claimants.</div>
+    <div class="finding teal"><strong>4. Previous claims history is the strongest single predictor of fraud.</strong><br/>Claimants with 3 or more previous claims show dramatically higher fraud rates. A tiered review system — automatic approval for first claims, enhanced scrutiny from the second onwards — would efficiently target investigative resources.</div>
+  </section>
+  <section>
+    <h2>Code Sample</h2>
+<pre><span class="cm"># Multi-factor fraud probability scoring</span>
+<span class="ck">def</span> fraud_prob(amt, prev, days, witness, police, pol_age):
+    p = 0.08  <span class="cm"># base fraud rate</span>
+    <span class="ck">if</span> amt > 80000:    p += 0.12  <span class="cm"># high value claim</span>
+    <span class="ck">if</span> prev >= 2:      p += 0.18  <span class="cm"># repeat claimant</span>
+    <span class="ck">if</span> days <= 1:      p += 0.10  <span class="cm"># same-day filing</span>
+    <span class="ck">if</span> witness == <span class="cs">"No"</span>: p += 0.08 <span class="cm"># no witness</span>
+    <span class="ck">if</span> pol_age <= 3:   p += 0.12  <span class="cm"># new policy, large claim</span>
+    <span class="ck">return</span> min(max(p, 0.02), 0.90)</pre>
+    <p>Full source code on <a href="https://github.com/CodeWithRas" style="color:var(--gold);">GitHub →</a></p>
+  </section>
+</main>
+<footer>Mutila Kasonkomona &nbsp;·&nbsp; Data Analyst, Lusaka &nbsp;·&nbsp;<a href="https://github.com/CodeWithRas">GitHub</a> &nbsp;·&nbsp;<a href="mailto:officialmutila@gmail.com">officialmutila@gmail.com</a> &nbsp;·&nbsp;<a href="https://wa.me/260972008816">WhatsApp</a></footer>
+</body>
+</html>
